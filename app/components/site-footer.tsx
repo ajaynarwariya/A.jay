@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { nav, site, socials } from "@/app/lib/content";
+import { BrandMark } from "@/app/components/brand-mark";
 
 export function SiteFooter() {
   return (
     <footer className="mt-24 border-t border-border bg-surface">
       <div className="mx-auto flex max-w-5xl flex-col gap-8 px-6 py-12 sm:flex-row sm:items-start sm:justify-between">
         <div className="max-w-sm">
-          <p className="font-semibold tracking-tight">
+          <p className="flex items-center gap-2 font-semibold tracking-tight">
+            <BrandMark className="size-6" />
             {site.name}
             <span className="text-accent">.</span>
           </p>

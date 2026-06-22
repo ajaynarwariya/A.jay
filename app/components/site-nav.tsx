@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { nav, site } from "@/app/lib/content";
+import { BrandMark } from "@/app/components/brand-mark";
 
 export function SiteNav() {
   const pathname = usePathname();
@@ -20,9 +21,7 @@ export function SiteNav() {
           className="group flex items-center gap-2 font-semibold tracking-tight"
           onClick={() => setOpen(false)}
         >
-          <span className="grid size-7 place-items-center rounded-md bg-accent text-accent-fg text-sm">
-            {site.name.charAt(0)}
-          </span>
+          <BrandMark className="size-7" />
           <span>{site.name.split(" ")[0]}</span>
           <span className="text-accent">.</span>
         </Link>

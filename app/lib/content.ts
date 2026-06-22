@@ -18,7 +18,7 @@ export const socials = [
   { label: "GitHub", href: "https://github.com/ajaynarwariya", handle: "ajaynarwariya" },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com/in/ajay-narwariya-46052620",
+    href: "https://www.linkedin.com/in/ajay-narwariya-460526202/",
     handle: "ajay-narwariya",
   },
   { label: "Email", href: `mailto:${site.email}`, handle: site.email },
